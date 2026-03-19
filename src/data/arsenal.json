@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Nmap",
+    "desc": "Network exploration tool and security / port scanner.",
+    "category": "Reconnaissance",
+    "tags": ["Network", "Scanner"],
+    "link": "https://nmap.org/"
+  },
+  {
+    "id": 2,
+    "name": "Burp Suite",
+    "desc": "Industry standard web vulnerability scanner and proxy.",
+    "category": "Web",
+    "tags": ["Proxy", "Scanner"],
+    "link": "https://portswigger.net/burp"
+  },
+  {
+    "id": 3,
+    "name": "Metasploit",
+    "desc": "The world’s most used penetration testing framework.",
+    "category": "Exploitation",
+    "tags": ["Framework", "RCE"],
+    "link": "https://www.metasploit.com/"
+  },
+  {
+    "id": 4,
+    "name": "Wireshark",
+    "desc": "Widely-used network protocol analyzer for deep inspection.",
+    "category": "Reconnaissance",
+    "tags": ["Traffic", "PCAP"],
+    "link": "https://www.wireshark.org/"
+  },
+  {
+    "id": 5,
+    "name": "SQLMap",
+    "desc": "Automatic SQL injection and database takeover tool.",
+    "category": "Web",
+    "tags": ["SQLi", "Database"],
+    "link": "https://sqlmap.org/"
+  },
+  {
+    "id": 6,
+    "name": "John the Ripper",
+    "desc": "Advanced offline password cracker.",
+    "category": "Cracking",
+    "tags": ["Hashes", "Brute Force"],
+    "link": "https://www.openwall.com/john/"
+  }
+]
