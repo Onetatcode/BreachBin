@@ -2,7 +2,8 @@ import React, { useState, Fragment } from 'react';
 import { Link } from 'react-router-dom';
 
 function Home() {
-    
+
+  // --- CLIPBOARD LOGIC ---
   const [copyFeedback, setCopyFeedback] = useState(false);
 
   const handleCopy = (text) => {
@@ -99,6 +100,7 @@ function Home() {
   ];
 
   return (
+    
     <main className="max-w-5xl mx-auto mt-24 px-6 text-center flex flex-col items-center relative pb-24">
       {/* Background Shapes */}
       <div className="absolute -top-20 -left-20 w-[300px] h-[300px] rounded-full bg-green-300/60 border-2 border-black -z-10 animate-shape-rotate hidden md:block"></div>
